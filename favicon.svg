@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ramani Talkies">
+  <defs>
+    <radialGradient id="g" cx="56%" cy="18%" r="86%">
+      <stop offset="0%" stop-color="#f79d11"/>
+      <stop offset="42%" stop-color="#f26a1b"/>
+      <stop offset="76%" stop-color="#de2a3c"/>
+      <stop offset="100%" stop-color="#c60a3e"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Archivo, Helvetica, Arial, sans-serif"
+        font-size="40" font-weight="700" fill="#ffffff" letter-spacing="-1.5">R</text>
+</svg>
